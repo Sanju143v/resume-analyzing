@@ -1,0 +1,6 @@
+{
+  "name": "ResuMatch AI - ATS Analyzer & Career Suite",
+  "description": "AI-powered semantic ATS resume analyzer, live resume builder with templates, cover letter generator, skill gap analysis, salary negotiation assistant, and mock interviewer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
